@@ -91,12 +91,17 @@ LANG_COLORS = {
     "Shell": "#89e051", "Ruby": "#701516", "Lua": "#000080", "GDScript": "#355570",
 }
 
-CW, LH, FS = 9.25, 21, 15.3
-PAD_X, TOP = 15, 54
-W = int(PAD_X * 2 + CW * 80)
-H = 24 * LH + TOP + 6
-MX, MT, MB = 30, 14, 46
-TW, TH = W + 2 * MX, H + MT + MB
+TW = 830
+MX, MT, MB = 8, 8, 26
+W = TW - 2 * MX
+PAD_X, TOP = 15, 48
+LH = 19
+CW = (W - 2 * PAD_X) / 80
+FS = round(CW * 1.65, 1)
+H = 21 * LH + TOP + 6
+TH = H + MT + MB
+T = 20.0
+FADE = T - 0.7
 T = 20.0
 FADE = T - 0.7
 
